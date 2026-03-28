@@ -1,0 +1,86 @@
+{
+  "tenants": {
+    "acme-edu": {
+      "id": "acme-edu",
+      "name": "Acme Education",
+      "logo": "🎓",
+      "theme": "blue",
+      "layout": "education",
+      "font": "inter",
+      "modules": {
+        "auth": true,
+        "dashboard": true,
+        "payments": true,
+        "notifications": true,
+        "analytics": false,
+        "crm": false,
+        "inventory": false
+      },
+      "branding": {
+        "primaryColor": "#3B82F6",
+        "sidebarBg": "#1E3A5F",
+        "logoText": "EduFactory"
+      },
+      "components": [
+        { "type": "hero", "text": "Welcome to Acme Education", "subtitle": "Learn anything, anytime." },
+        { "type": "stats", "items": [{"label":"Students","value":"12,400"},{"label":"Courses","value":"340"},{"label":"Revenue","value":"$82K"}] },
+        { "type": "cta", "label": "Enroll Now", "href": "/enroll" }
+      ]
+    },
+    "shopify-clone": {
+      "id": "shopify-clone",
+      "name": "ShopSaaS",
+      "logo": "🛒",
+      "theme": "green",
+      "layout": "ecommerce",
+      "font": "poppins",
+      "modules": {
+        "auth": true,
+        "dashboard": true,
+        "payments": true,
+        "notifications": true,
+        "analytics": true,
+        "crm": true,
+        "inventory": true
+      },
+      "branding": {
+        "primaryColor": "#10B981",
+        "sidebarBg": "#064E3B",
+        "logoText": "ShopSaaS"
+      },
+      "components": [
+        { "type": "hero", "text": "Your eCommerce Command Center", "subtitle": "Manage orders, products and growth." },
+        { "type": "stats", "items": [{"label":"Orders","value":"5,821"},{"label":"Products","value":"1,200"},{"label":"Revenue","value":"$240K"}] },
+        { "type": "cta", "label": "View Store", "href": "/store" }
+      ]
+    },
+    "crm-pro": {
+      "id": "crm-pro",
+      "name": "CRM Pro",
+      "logo": "📊",
+      "theme": "purple",
+      "layout": "crm",
+      "font": "inter",
+      "modules": {
+        "auth": true,
+        "dashboard": true,
+        "payments": false,
+        "notifications": true,
+        "analytics": true,
+        "crm": true,
+        "inventory": false
+      },
+      "branding": {
+        "primaryColor": "#8B5CF6",
+        "sidebarBg": "#2E1065",
+        "logoText": "CRM Pro"
+      },
+      "components": [
+        { "type": "hero", "text": "Customer Relationship Hub", "subtitle": "Track deals, contacts, and pipelines." },
+        { "type": "stats", "items": [{"label":"Contacts","value":"8,300"},{"label":"Deals","value":"420"},{"label":"Win Rate","value":"68%"}] },
+        { "type": "cta", "label": "Open Pipeline", "href": "/crm" }
+      ]
+    }
+  },
+  "activeTenant": "acme-edu"
+}
