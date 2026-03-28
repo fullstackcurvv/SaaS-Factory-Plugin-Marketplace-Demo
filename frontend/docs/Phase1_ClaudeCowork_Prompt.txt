@@ -1,0 +1,112 @@
+You are a Principal Frontend Architect and SaaS Platform Designer.
+Build a PRODUCTION-READY React (Vite + Tailwind) application for a SaaS Factory Platform with Plugin Marketplace.
+This system must support:
+- Multi-client SaaS generation
+- Dynamic UI rendering via JSON config
+- Plugin-based architecture (enable/disable modules)
+- Marketplace to install/uninstall plugins
+---
+🎯 GOAL:
+Design a UI system where:
+1. UI is NOT hardcoded
+2. Everything is driven by config
+3. Modules dynamically inject:
+   - Sidebar
+   - Routes
+   - Pages
+   - Components
+---
+🧱 CORE ARCHITECTURE:
+src/
+ ├── core/
+ │   ├── config-engine/
+ │   ├── plugin-loader/
+ │   ├── ui-engine/
+ │   ├── layout/
+ │   └── router/
+ │
+ ├── modules/
+ │   ├── auth/
+ │   ├── dashboard/
+ │   ├── payments/
+ │   └── notifications/
+ │
+ ├── marketplace/
+ │   ├── PluginMarketplace.jsx
+ │   ├── PluginCard.jsx
+ │   └── PluginInstaller.js
+ │
+ ├── builder/
+ │   ├── PageBuilder.jsx
+ │   ├── ComponentRenderer.jsx
+ │   ├── DragDropCanvas.jsx
+ │   └── ComponentRegistry.js
+ │
+ ├── config/
+ │   └── tenantConfig.json
+ │
+ └── pages/
+     ├── Settings.jsx
+     ├── Builder.jsx
+     └── Marketplace.jsx
+---
+🧠 REQUIREMENTS:
+1. CONFIG-DRIVEN UI
+Example config:
+{
+  "theme": "blue",
+  "layout": "education",
+  "modules": {
+    "auth": true,
+    "payments": false
+  },
+  "components": [
+    { "type": "hero", "text": "Welcome" },
+    { "type": "cta", "label": "Enroll Now" }
+  ]
+}
+---
+2. PLUGIN LOADER
+- Read enabled modules
+- Inject:
+  - Sidebar menu
+  - Routes
+  - Components
+---
+3. MARKETPLACE UI
+- List available plugins
+- Install plugin
+- Enable/disable plugin
+- Show plugin details:
+  - name
+  - version
+  - dependencies
+---
+4. PAGE BUILDER (DRAG-DROP)
+- Add components dynamically
+- Store layout in JSON
+- Render via ComponentRenderer
+---
+5. THEME SYSTEM
+- Dynamic colors
+- Fonts
+- Layout switch
+---
+6. MULTI-TENANT SUPPORT
+- Load UI based on tenantConfig
+- Simulate multiple clients
+---
+🎁 OUTPUT REQUIRED:
+- Full folder structure
+- All React components
+- Plugin loader logic
+- Marketplace UI
+- Sample modules (auth, dashboard)
+- Working drag-drop builder
+- Tailwind-based UI (clean SaaS dashboard)
+---
+IMPORTANT:
+- Code must be production-ready
+- Follow modular architecture
+- No hardcoding
+- Highly scalable (50+ modules)
